@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Estaco | 100% US-Grown Organic Overnight Oats</title>
+    <title>Estaco | Whole-Food Organic Overnight Oats</title>
     <!-- D3 & TopoJSON for Accurate US Vector Map -->
     <script src="https://d3js.org/d3.v7.min.js"></script>
     <script src="https://unpkg.com/topojson-client@3"></script>
@@ -122,7 +122,7 @@
                 <div class="lg:col-span-7 space-y-6 text-left">
                     <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-olive-100/70 border border-olive-600/20 text-olive-800 text-xs font-semibold uppercase tracking-wider">
                         <span class="w-2 h-2 rounded-full bg-olive-600 animate-pulse"></span>
-                        100% US-Grown Organic Agriculture
+                        Whole-Food Organic Agriculture
                     </div>
                     
                     <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-earth-900 leading-[1.15]">
@@ -130,13 +130,13 @@
                     </h1>
                     
                     <p class="text-lg text-earth-800/80 max-w-2xl leading-relaxed">
-                        Pure, allergen-free overnight oats mix crafted for student-athletes and active humans. Made from 7 uncompromised American ingredients—zero added sugar, zero seed oils, zero nuts.
+                        Pure, nut-free overnight oats mix crafted for student-athletes and active humans. Made from 5 uncompromised whole ingredients—zero added sugar, zero seed oils, zero fillers.
                     </p>
 
                     <!-- Feature Pillars Badges -->
                     <div class="pt-2 flex flex-wrap gap-2 sm:gap-3 text-xs font-semibold text-olive-900">
                         <span class="px-3.5 py-1.5 bg-cream-100 rounded-lg border border-cream-200">✓ 100% Nut-Free</span>
-                        <span class="px-3.5 py-1.5 bg-cream-100 rounded-lg border border-cream-200">✓ Organic US Farm Sourced</span>
+                        <span class="px-3.5 py-1.5 bg-cream-100 rounded-lg border border-cream-200">✓ 4 US Farm Staples + Spanish Carob</span>
                         <span class="px-3.5 py-1.5 bg-cream-100 rounded-lg border border-cream-200">✓ Zero Added Sugar or Oils</span>
                         <span class="px-3.5 py-1.5 bg-cream-100 rounded-lg border border-cream-200">✓ $9.99 / 1kg Bulk Drop</span>
                     </div>
@@ -171,7 +171,7 @@
                     </div>
                 </div>
 
-<!-- Hero Graphic Right -->
+                <!-- Hero Graphic Right -->
                 <div class="lg:col-span-5 relative flex justify-center">
                     <!-- Clean Photo Container Card -->
                     <div class="w-full max-w-md bg-cream-100 rounded-3xl p-4 border border-cream-200 shadow-xl shadow-earth-800/5 relative overflow-hidden group">
@@ -180,7 +180,7 @@
                         <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden border border-cream-200/80 shadow-sm bg-white">
                             <img 
                                 src="images/hero-flatlay.jpg" 
-                                alt="Estaco 100% US-Grown Organic Overnight Oats flat lay with 7 raw ingredients and prepared bowl" 
+                                alt="Estaco Organic Overnight Oats flat lay with 5 raw ingredients and prepared bowl" 
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                             >
                         </div>
@@ -210,10 +210,10 @@
             <div class="text-center max-w-3xl mx-auto mb-12">
                 <span class="text-xs font-bold uppercase tracking-widest text-olive-700">Radical Sourcing Transparency</span>
                 <h2 class="font-serif text-3xl sm:text-4xl font-normal text-earth-900 mt-2">
-                    7 Ingredients. 100% US Agricultural Soil.
+                    5 Ingredients. Traced to the Soil.
                 </h2>
                 <p class="text-earth-800/80 mt-3 text-base">
-                    Every ingredient in our bag is grown domestically with zero added sugar, zero seed oils, and zero preservatives. Select any pin on the map to explore its origin and nutritional purpose.
+                    Four foundational crops grown on US farms—paired with Mediterranean carob from Spain, our sole imported ingredient. Select any pin to explore its origin and nutritional purpose.
                 </p>
             </div>
 
@@ -222,7 +222,7 @@
                 <!-- Interactive SVG Map -->
                 <div class="lg:col-span-8 bg-white rounded-3xl p-6 sm:p-8 border border-cream-200 shadow-sm relative">
                     <div class="flex items-center justify-between mb-4">
-                        <span class="text-xs font-semibold text-earth-800/60 uppercase tracking-wider">USA Agricultural Provenance</span>
+                        <span class="text-xs font-semibold text-earth-800/60 uppercase tracking-wider">Ingredient Provenance Map</span>
                         <span class="text-xs text-olive-700 font-medium">Select any pin to view details</span>
                     </div>
 
@@ -237,12 +237,10 @@
                         <div class="flex flex-wrap gap-2 text-xs font-semibold">
                             <button id="pill-wyoming" onclick="triggerPin('wyoming')" class="px-3 py-1.5 rounded-lg bg-olive-700 text-cream-50 transition-all">Wyoming (HQ)</button>
                             <button id="pill-oats" onclick="triggerPin('oats')" class="px-3 py-1.5 rounded-lg bg-cream-100 hover:bg-olive-700 hover:text-cream-50 text-earth-800 border border-cream-200 transition-all">01. Rolled Oats</button>
-                            <button id="pill-flax" onclick="triggerPin('flax')" class="px-3 py-1.5 rounded-lg bg-cream-100 hover:bg-olive-700 hover:text-cream-50 text-earth-800 border border-cream-200 transition-all">02. Golden Flax</button>
-                            <button id="pill-sunflower" onclick="triggerPin('sunflower')" class="px-3 py-1.5 rounded-lg bg-cream-100 hover:bg-olive-700 hover:text-cream-50 text-earth-800 border border-cream-200 transition-all">03. Sunflower Seeds</button>
-                            <button id="pill-chia" onclick="triggerPin('chia')" class="px-3 py-1.5 rounded-lg bg-cream-100 hover:bg-olive-700 hover:text-cream-50 text-earth-800 border border-cream-200 transition-all">04. Chia Seeds</button>
-                            <button id="pill-raisins" onclick="triggerPin('raisins')" class="px-3 py-1.5 rounded-lg bg-cream-100 hover:bg-olive-700 hover:text-cream-50 text-earth-800 border border-cream-200 transition-all">05. California Raisins</button>
-                            <button id="pill-prunes" onclick="triggerPin('prunes')" class="px-3 py-1.5 rounded-lg bg-cream-100 hover:bg-olive-700 hover:text-cream-50 text-earth-800 border border-cream-200 transition-all">06. Diced Prunes</button>
-                            <button id="pill-carob" onclick="triggerPin('carob')" class="px-3 py-1.5 rounded-lg bg-cream-100 hover:bg-olive-700 hover:text-cream-50 text-earth-800 border border-cream-200 transition-all">07. Carob Powder</button>
+                            <button id="pill-soybean" onclick="triggerPin('soybean')" class="px-3 py-1.5 rounded-lg bg-cream-100 hover:bg-olive-700 hover:text-cream-50 text-earth-800 border border-cream-200 transition-all">02. Roasted Soybeans</button>
+                            <button id="pill-flax" onclick="triggerPin('flax')" class="px-3 py-1.5 rounded-lg bg-cream-100 hover:bg-olive-700 hover:text-cream-50 text-earth-800 border border-cream-200 transition-all">03. Golden Flaxseed Meal</button>
+                            <button id="pill-raisins" onclick="triggerPin('raisins')" class="px-3 py-1.5 rounded-lg bg-cream-100 hover:bg-olive-700 hover:text-cream-50 text-earth-800 border border-cream-200 transition-all">04. California Raisins</button>
+                            <button id="pill-carob" onclick="triggerPin('carob')" class="px-3 py-1.5 rounded-lg bg-cream-100 hover:bg-olive-700 hover:text-cream-50 text-earth-800 border border-cream-200 transition-all">05. Carob (Spain)</button>
                         </div>
                     </div>
                 </div>
@@ -281,7 +279,7 @@
             <div class="mt-12 p-8 bg-olive-800 text-cream-50 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-6">
                 <div>
                     <h3 class="font-serif text-2xl font-bold">What We Explicitly Leave Out:</h3>
-                    <p class="text-cream-200 text-sm mt-1">No refined sugars, no seed oils (canola/sunflower oil sprays), no preservatives, no nuts, and no artificial flavorings.</p>
+                    <p class="text-cream-200 text-sm mt-1">No refined sugars, no seed oils (canola/sunflower oil sprays), no preservatives, no tree nuts or peanuts, and no artificial flavorings.</p>
                 </div>
                 <div class="px-6 py-3 rounded-full bg-cream-50 text-olive-900 font-bold text-xs uppercase tracking-wider whitespace-nowrap">
                     100% Clean Label
@@ -363,15 +361,15 @@
                     </h2>
                     
                     <p class="text-earth-800/80 text-base leading-relaxed">
-                        Instead of using isolated whey or soy protein powders, Estaco gets its dense nutritional profile strictly from whole grains, cold-milled flax, chia, and raw sunflower kernels.
+                        Instead of relying on ultra-processed protein isolates or synthetic gums, Estaco gets its complete amino acid and micronutrient profile strictly from whole rolled oats, roasted soybeans, cold-milled golden flaxseed, raisins, and Spanish carob.
                     </p>
 
                     <!-- Key Macro Cards -->
                     <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-2">
                         <div class="bg-white p-4 rounded-2xl border border-cream-200">
                             <span class="block text-xs font-semibold text-earth-800/60 uppercase">Protein</span>
-                            <span class="text-2xl font-serif font-bold text-olive-800">14.5g</span>
-                            <span class="block text-[11px] text-earth-800/60">Whole Plant Base</span>
+                            <span class="text-2xl font-serif font-bold text-olive-800">18.5g</span>
+                            <span class="block text-[11px] text-earth-800/60">Complete Plant Amino</span>
                         </div>
                         <div class="bg-white p-4 rounded-2xl border border-cream-200">
                             <span class="block text-xs font-semibold text-earth-800/60 uppercase">Dietary Fiber</span>
@@ -419,19 +417,19 @@
                         <!-- Nutrition Rows -->
                         <div class="divide-y divide-earth-900/20 text-xs text-earth-900">
                             <div class="flex justify-between py-1.5">
-                                <span><strong class="font-bold">Total Fat</strong> 11.5g</span>
-                                <strong class="font-bold">15%</strong>
+                                <span><strong class="font-bold">Total Fat</strong> 10.5g</span>
+                                <strong class="font-bold">13%</strong>
                             </div>
                             <div class="flex justify-between py-1.5 pl-4 text-earth-800/80">
-                                <span>Saturated Fat 1.5g</span>
-                                <span>8%</span>
+                                <span>Saturated Fat 1.4g</span>
+                                <span>7%</span>
                             </div>
                             <div class="flex justify-between py-1.5 pl-4 text-earth-800/80">
-                                <span>Polyunsaturated Fat 6.2g (Omega-3 ALA)</span>
+                                <span>Polyunsaturated Fat 5.8g (Omega-3 ALA)</span>
                                 <span>—</span>
                             </div>
                             <div class="flex justify-between py-1.5 pl-4 text-earth-800/80">
-                                <span>Monounsaturated Fat 3.2g</span>
+                                <span>Monounsaturated Fat 2.8g</span>
                                 <span>—</span>
                             </div>
                             <div class="flex justify-between py-1.5">
@@ -439,15 +437,15 @@
                                 <strong class="font-bold">0%</strong>
                             </div>
                             <div class="flex justify-between py-1.5">
-                                <span><strong class="font-bold">Total Carbohydrate</strong> 58g</span>
-                                <strong class="font-bold">21%</strong>
+                                <span><strong class="font-bold">Total Carbohydrate</strong> 55g</span>
+                                <strong class="font-bold">20%</strong>
                             </div>
                             <div class="flex justify-between py-1.5 pl-4 text-earth-800/80">
                                 <span>Dietary Fiber 12.5g</span>
                                 <strong class="font-bold text-earth-900">45%</strong>
                             </div>
                             <div class="flex justify-between py-1.5 pl-4 text-earth-800/80">
-                                <span>Total Sugars 13.5g</span>
+                                <span>Total Sugars 12.0g</span>
                                 <span>—</span>
                             </div>
                             <div class="flex justify-between py-1.5 pl-8 text-olive-800 font-medium">
@@ -455,22 +453,22 @@
                                 <strong class="font-bold text-earth-900">0%</strong>
                             </div>
                             <div class="flex justify-between py-1.5 border-t border-earth-900">
-                                <span><strong class="font-bold">Protein</strong> 14.5g</span>
-                                <strong class="font-bold">29%</strong>
+                                <span><strong class="font-bold">Protein</strong> 18.5g</span>
+                                <strong class="font-bold">37%</strong>
                             </div>
                         </div>
 
                         <!-- Micronutrient Footer Grid -->
                         <div class="border-t-4 border-earth-900 pt-2 grid grid-cols-2 gap-x-4 gap-y-1 text-[11px] text-earth-800/90 border-b border-earth-900 pb-2 mt-1">
-                            <div>Potassium 420mg • 9%</div>
-                            <div>Magnesium 145mg • 35%</div>
-                            <div>Iron 4.2mg • 23%</div>
-                            <div>Vitamin E 3.8mg • 25%</div>
+                            <div>Potassium 480mg • 10%</div>
+                            <div>Magnesium 155mg • 37%</div>
+                            <div>Iron 4.8mg • 27%</div>
+                            <div>Calcium 110mg • 8%</div>
                         </div>
 
                         <!-- Ingredients List Block -->
                         <div class="pt-3 text-[11px] leading-tight text-earth-800">
-                            <strong class="font-bold uppercase tracking-wider text-earth-900">INGREDIENTS:</strong> Organic Rolled Oats, Cold-Milled Golden Flaxseed, Organic Sunflower Seed Kernels, Organic Chia Seeds, Sun-Dried Raisins, Diced Unsweetened Prunes, Organic Carob Powder.
+                            <strong class="font-bold uppercase tracking-wider text-earth-900">INGREDIENTS:</strong> Organic Rolled Oats, Whole Roasted Soybeans, Cold-Milled Golden Flaxseed Meal, Sun-Dried Raisins, Organic Carob Powder (Spain).
                         </div>
                     </div>
                 </div>
@@ -580,7 +578,7 @@
         </div>
     </section>
 
-<!-- CO-FOUNDERS STORY SECTION -->
+    <!-- CO-FOUNDERS STORY SECTION -->
     <section id="founders" class="py-20 bg-cream-50 border-y border-cream-200/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
@@ -692,7 +690,7 @@
                         </div>
                         <h3 class="font-serif text-2xl font-bold text-earth-900 mb-2">2. Synced Production Run</h3>
                         <p class="text-earth-800/70 text-sm leading-relaxed mb-4">
-                            Every 90 days, we aggregate all national team orders and blend 100% fresh US farm crops directly in single production runs.
+                            Every 90 days, we aggregate all national team orders and blend fresh crops directly in single, traceable production runs.
                         </p>
                     </div>
                     <div class="pt-4 border-t border-cream-100 flex items-center justify-between text-xs font-semibold text-earth-800/70">
@@ -815,7 +813,7 @@
                         <span class="font-serif text-2xl font-bold tracking-tight">Estaco</span>
                     </div>
                     <p class="text-cream-200/80 text-sm max-w-md">
-                        Clean, 100% US-Grown Organic Overnight Oats for high school & university athletes. Wyoming Registered Entity.
+                        Clean, whole-food organic overnight oats for high school & university athletes. Wyoming Registered Entity.
                     </p>
                     <p class="text-xs text-cream-300/50 pt-2">
                         © <script>document.write(new Date().getFullYear())</script> Estaco LLC. All rights reserved. Nut-Free & Organic Agriculture.
@@ -873,62 +871,44 @@
                 tag: "Ingredient 01 • Complex Carbs",
                 title: "US Organic Rolled Oats",
                 desc: "Sourced from North Dakota millers. These heavy rolled oats deliver clean, complex, slow-digesting carbohydrates that provide steady, sustained physical energy without blood sugar spikes.",
-                ingredients: "Upper Midwest Grain Farms",
+                ingredients: "Upper Midwest Grain Farms (USA)",
                 standards: "100% Certified US Organic"
+            },
+            soybean: {
+                coords: [-93.5, 42.0],
+                label: "Iowa / Midwest",
+                tag: "Ingredient 02 • Complete Plant Protein",
+                title: "US Whole Roasted Soybeans",
+                desc: "Grown in the American Midwest and dry-roasted without oils. Whole soybeans deliver complete essential amino acids, iron, and a hearty, toasted crunch without relying on ultra-processed protein isolates.",
+                ingredients: "Midwest Soybean Farms (USA)",
+                standards: "Non-GMO & Dry-Roasted (Zero Oil)"
             },
             flax: {
                 coords: [-109.5, 47.0],
                 label: "Montana",
-                tag: "Ingredient 02 • Plant Omega-3s",
-                title: "Cold-Milled Golden Flaxseed",
-                desc: "Sourced from Montana's high plains. Cold-milled to preserve essential Alpha-Linolenic Acid (ALA Omega-3s). Soluble fibers create a rich, creamy porridge texture when soaked overnight.",
-                ingredients: "Montana Agricultural Fields",
+                tag: "Ingredient 03 • Plant Omega-3s",
+                title: "Cold-Milled Golden Flaxseed Meal",
+                desc: "Sourced from Montana's high plains. Cold-milled to preserve essential Alpha-Linolenic Acid (ALA Omega-3s). Soluble fibers naturally bind liquid to create a rich, creamy porridge texture overnight.",
+                ingredients: "Montana Agricultural Fields (USA)",
                 standards: "Cold-Milled & Non-GMO"
-            },
-            sunflower: {
-                coords: [-100.2, 44.4],
-                label: "South Dakota",
-                tag: "Ingredient 03 • Crunch & Recover",
-                title: "Sunflower Seed Kernels",
-                desc: "Raw, unsalted kernels grown in South Dakota. They provide a firm structural crunch alongside high levels of Vitamin E for muscle cell recovery and bioavailable magnesium.",
-                ingredients: "Dakota Sunflower Growers",
-                standards: "Raw, Unsalted & Allergen-Safe"
-            },
-            chia: {
-                coords: [-84.87, 37.83],
-                label: "Kentucky Region",
-                tag: "Ingredient 04 • Fiber & Hydration",
-                title: "USA Organic Chia Seeds",
-                desc: "Hydrophilic seeds grown by domestic farmers in the Kentucky/Tennessee region. They swell in liquid overnight, binding the oat matrix together while delivering dense soluble fiber.",
-                ingredients: "Kentucky/Tennessee Regional Farms",
-                standards: "Whole-Seed Pure Standard"
             },
             raisins: {
                 coords: [-119.7, 36.7],
                 label: "Fresno, CA",
-                tag: "Ingredient 05 • Natural Glycogen",
+                tag: "Ingredient 04 • Natural Glycogen",
                 title: "California Sun-Dried Raisins",
                 desc: "Naturally sun-dried in California's Fresno Valley. Unsulfured and unsweetened, they provide clean, fast-acting natural fruit sugars for post-workout glycogen replenishment.",
-                ingredients: "Fresno Central Valley Orchards",
+                ingredients: "Fresno Central Valley Orchards (USA)",
                 standards: "Unsulfured & Unsweetened"
             },
-            prunes: {
-                coords: [-120.5, 35.8],
-                label: "Central Coast, CA",
-                tag: "Ingredient 06 • Bone & Gut Health",
-                title: "Diced Unsweetened Prunes",
-                desc: "Pure California prunes, diced and lightly dusted with oat flour. Packed with potassium, sorbitol, and boron to support gut health, joint recovery, and bone density.",
-                ingredients: "California Central Coast Orchards",
-                standards: "Zero Added Sugar or Oils"
-            },
             carob: {
-                coords: [-111.65, 34.04],
-                label: "Southwest US",
-                tag: "Ingredient 07 • Pure Flavor",
-                title: "Organic Carob Powder",
-                desc: "Pure, caffeine-free roasted carob powder from Southwest processors. It infuses the oats with a rich, natural cocoa-like depth without adding refined sugars or artificial stimulants.",
-                ingredients: "Southwest Domestic Processors",
-                standards: "Pure, Caffeine-Free & Nut-Free"
+                svgPos: [825, 515], // Positioned in Mediterranean Origin Inset Box
+                label: "Spain (Import)",
+                tag: "Ingredient 05 • Sole Imported Ingredient",
+                title: "Spanish Organic Carob Powder",
+                desc: "Our only non-US ingredient—sourced directly from Mediterranean carob orchards in Spain, where the world's finest carob grows. Pure, caffeine-free roasted carob adds rich cocoa-like depth with zero added sugar.",
+                ingredients: "Valencia & Andalusia Orchards (Spain)",
+                standards: "EU/USDA Organic & Caffeine-Free"
             }
         };
 
@@ -961,6 +941,40 @@
                 .attr("fill", "#EFE8DA")
                 .attr("stroke", "#E3D7C1")
                 .attr("stroke-width", 1.2);
+
+            // Mediterranean / Spain Origin Inset Callout (Bottom Right of Map)
+            const insetG = svg.append("g")
+                .attr("class", "spain-inset")
+                .style("cursor", "pointer")
+                .on("click", function() { window.updateCard('carob'); });
+
+            insetG.append("rect")
+                .attr("x", 740)
+                .attr("y", 455)
+                .attr("width", 195)
+                .attr("height", 105)
+                .attr("rx", 16)
+                .attr("fill", "#F4F6F2")
+                .attr("stroke", "#5C724E")
+                .attr("stroke-width", 1.2)
+                .attr("stroke-dasharray", "4 3");
+
+            insetG.append("text")
+                .attr("x", 756)
+                .attr("y", 480)
+                .attr("font-size", "10px")
+                .attr("font-weight", "700")
+                .attr("letter-spacing", "0.08em")
+                .attr("fill", "#4A5D3E")
+                .text("MEDITERRANEAN ORIGIN");
+
+            insetG.append("text")
+                .attr("x", 756)
+                .attr("y", 542)
+                .attr("font-size", "10px")
+                .attr("fill", "#2C2520")
+                .attr("opacity", 0.65)
+                .text("Sole non-US crop (Carob)");
 
             // Map Pins Group
             const pinsGroup = svg.append("g").attr("class", "pins-layer");
@@ -1002,10 +1016,10 @@
                 cardStd.innerText = data.standards;
             };
 
-            // Render Pins dynamically from coordinates
+            // Render Pins dynamically from coordinates or inset SVG position
             Object.keys(provenanceData).forEach(key => {
                 const data = provenanceData[key];
-                const point = projection(data.coords);
+                const point = data.svgPos ? data.svgPos : projection(data.coords);
 
                 if (!point) return;
 
